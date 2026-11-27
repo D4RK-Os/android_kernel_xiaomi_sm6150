@@ -26,6 +26,8 @@
 #include <linux/nfcinfo.h>
 
 #define NFC_SET_PWR			_IOW(0xE9, 0x01, unsigned int)
+/* The arm64 PN8x HAL encodes the same scalar argument as long. */
+#define NFC_SET_PWR_64			_IOW(0xE9, 0x01, __u64)
 #define ESE_SET_PWR			_IOW(0xE9, 0x02, unsigned int)
 #define ESE_GET_PWR			_IOR(0xE9, 0x03, unsigned int)
 #define SET_RX_BLOCK			_IOW(0xE9, 0x04, unsigned int)

@@ -669,6 +669,7 @@ static long nfc_ioctl(struct file *pfile, unsigned int cmd,
 
 	switch (cmd) {
 	case NFC_SET_PWR:
+	case NFC_SET_PWR_64:
 		r = nfc_ioctl_power_states(pfile, arg);
 		break;
 	case ESE_SET_PWR:
